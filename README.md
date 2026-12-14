@@ -158,6 +158,7 @@ In this awesome list, we have meticulously compiled a range of resources, includ
 
 ## Tools & Software
 
+- [Tensorant](https://tensorant.io) 🛠️: Post-training platform for open-weight LLMs (SFT, DPO, and GRPO RL with LoRA/QLoRA), statistical base-vs-tuned evaluations, failure distillation, and multi-LoRA vLLM serving on managed GPUs or your own cloud accounts.
 - [LLaMA Efficient Tuning](https://sourceforge.net/projects/llama-efficient-tuning.mirror/) 🛠️: Easy-to-use LLM fine-tuning framework (LLaMA-2, BLOOM, Falcon).
 - [H2O LLM Studio](https://sourceforge.net/projects/h2o-llm-studio.mirror/) 🛠️: Framework and no-code GUI for fine-tuning LLMs.
 - [PEFT](https://sourceforge.net/projects/peft.mirror/) 🛠️: Parameter-Efficient Fine-Tuning (PEFT) methods for efficient adaptation of pre-trained language models to downstream applications.
